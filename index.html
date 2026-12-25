@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101310">
+  <meta name="description" content="探索明日方舟的戰術策略世界，查看 Windows 玩家下載及註冊流程。">
+  <title>明日方舟 | Windows 玩家指南</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="明日方舟 玩家指南首頁">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-text">ARKNIGHTS <small>PLAYER GUIDE</small></span>
+    </a>
+    <nav aria-label="主選單"><a href="#gallery">遊戲畫廊</a><a href="#preview">影片</a><a href="#steps">開始遊玩</a></nav>
+    <span class="platform"><span class="windows-icon" aria-hidden="true"></span> WINDOWS</span>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="dash"></span> TACTICAL RPG <span class="eyebrow-divider">/</span> PC GUIDE</div>
+        <h1 id="hero-title">明日方舟</h1>
+        <p class="english-title">ARKNIGHTS</p>
+        <p class="intro">組建幹員小隊，挑戰戰術關卡。<br>下載 Windows 版並註冊帳號，開始遊玩。</p>
+        <div class="region-picker">
+          <label for="region">選擇地區</label>
+          <select id="region" name="region"><option value="HK">香港 · HK</option><option value="TW">台灣 · TW</option><option value="MO">澳門 · MO</option></select>
+        </div>
+        <div class="actions">
+          <button class="primary" id="start" type="button"><span class="download-icon" aria-hidden="true">↓</span> 下載 Windows 版 <span class="arrow" aria-hidden="true">→</span></button>
+        </div>
+        <p class="cta-note">Windows PC · 下載後完成帳號註冊</p>
+      </div>
+      <button class="hero-banner" type="button" aria-label="前往明日方舟下載與註冊">
+        <span class="scene-label" aria-hidden="true"><i></i> TERRA / OPERATOR VIEW
+          <span class="scene-cube"><b></b><b></b><b></b><b></b><b></b><b></b></span>
+        </span>
+        <span class="scene-plane">
+          <img src="hero.jpg" alt="明日方舟幹員展示" width="1920" height="1080" fetchpriority="high">
+          <span class="scene-corners" aria-hidden="true"></span>
+          <span class="scene-scan" aria-hidden="true"></span>
+        </span>
+        <span class="scene-footer" aria-hidden="true"><span>FIELD DISPLAY</span><span>01 / 01</span></span>
+      </button>
+      <div class="hero-stripe" aria-hidden="true"></div>
+    </section>
+
+    <section class="details gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading"><span class="index">01 / GALLERY</span><h2 id="gallery-title">遊戲畫廊</h2></div>
+      <div class="gallery-grid">
+        <button type="button" class="gallery-item"><img src="scene-1.jpg" alt="明日方舟場景圖 1" loading="lazy" width="1200" height="628"></button>
+        <button type="button" class="gallery-item"><img src="scene-2.jpg" alt="明日方舟場景圖 2" loading="lazy" width="1200" height="628"></button>
+        <button type="button" class="gallery-item"><img src="scene-3.jpg" alt="明日方舟場景圖 3" loading="lazy" width="1200" height="628"></button>
+        <button type="button" class="gallery-item"><img src="scene-4.jpg" alt="明日方舟場景圖 4" loading="lazy" width="1200" height="628"></button>
+      </div>
+    </section>
+
+    <section class="details preview" id="preview" aria-labelledby="preview-title">
+      <div class="section-heading"><span class="index">02 / VIDEO</span><h2 id="preview-title">幹員展示影片</h2></div>
+      <video controls playsinline preload="none" poster="scene-2.jpg" aria-label="明日方舟幹員展示影片">
+        <source src="preview.mp4" type="video/mp4">
+        你的瀏覽器不支援影片播放。
+      </video>
+    </section>
+
+    <section class="details" id="about" aria-labelledby="about-title">
+      <div class="section-heading"><span class="index">03 / FIELD NOTES</span><h2 id="about-title">遊戲特色</h2></div>
+      <div class="features">
+        <article><span class="feature-symbol" aria-hidden="true">◇</span><h3>戰術部署</h3><p>依照關卡地形與敵人動向，規劃幹員的部署位置。</p></article>
+        <article><span class="feature-symbol" aria-hidden="true">▦</span><h3>幹員組隊</h3><p>搭配不同職業與能力，組成適合任務的隊伍。</p></article>
+        <article><span class="feature-symbol" aria-hidden="true">△</span><h3>泰拉世界</h3><p>透過任務與故事，探索這個充滿衝突的世界。</p></article>
+      </div>
+    </section>
+
+    <section class="steps" id="steps" aria-labelledby="steps-title">
+      <div class="section-heading"><span class="index">04 / GET STARTED</span><h2 id="steps-title">開始遊玩</h2></div>
+      <ol><li><b>01</b><span>選擇你的地區</span></li><li><b>02</b><span>使用 Windows 電腦前往下載</span></li><li><b>03</b><span>安裝遊戲並完成帳號註冊</span></li></ol>
+      <button class="primary repeat-start" type="button"><span aria-hidden="true">↓</span> 下載 Windows 版</button>
+    </section>
+  </main>
+  <div class="sticky-cta" hidden><span>明日方舟 <small>Windows PC</small></span><button class="primary repeat-start" type="button">↓ 下載遊戲</button></div>
+  <footer><span>ARKNIGHTS / PLAYER GUIDE</span><span>玩家資訊指南 · 非官方網站</span></footer>
+
+  <dialog id="notice" aria-labelledby="notice-title">
+    <form method="dialog"><button class="close" aria-label="關閉" value="close">×</button></form>
+    <span class="index">PLAYER GUIDE</span>
+    <h2 id="notice-title">下載連結準備中</h2>
+    <p id="notice-text">目前尚未設定此地區的下載連結，請稍後再回來查看。</p>
+    <form method="dialog"><button class="primary" value="close">了解</button></form>
+  </dialog>
+  <dialog id="lightbox" aria-label="圖片預覽">
+    <form method="dialog"><button class="close" aria-label="關閉" value="close">×</button></form>
+    <img id="lightbox-image" alt="">
+  </dialog>
+</body>
+</html>
+
